@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.name {
+    display: flex;
+    flex: 15;
+    flex-direction: column;
+    background-color: rgb(237, 237, 237);
+    margin: 12px;
+    border-radius: 24px;
+}
+
+.me {
+    font-size: 45px;
+    padding: 6px 6px 6px 12px;
+    flex: 3;
+}
+
+.aka {
+    font-size: 25px;
+    flex: 2;
+    padding: 0px 6px 6px 12px;
+}
+
+
+.content {
+    display: flex;
+    flex: 85;
+}
+
+
+.navigation-bar {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin: 6px 6px 12px 12px;
+    border-radius: 10px;
+    gap: 1%;
+}
+
+.item {
+    padding: 16px;
+    background-color: rgb(237, 237, 237);
+    border: none;
+    flex: 1;
+}
+
+#about-btn {
+    border-radius: 24px 24px 4px 4px;
+}
+
+#skills-btn, #projects-btn {
+    border-radius: 4px 4px 4px 4px;
+}
+
+#socials-btn {
+    border-radius: 4px 4px 24px 24px;
+}
+
+.item:hover {
+    cursor: pointer;
+    background-color: rgb(201, 201, 201);
+}
+
+.item:active {
+    background-color: rgb(189, 189, 189);
+}
+
+
+.details {
+    flex: 4;
+    margin: 6px 12px 12px 6px;
+    padding: 12px;
+    border-radius: 24px;
+    background-color: rgb(237, 237, 237);
+}
