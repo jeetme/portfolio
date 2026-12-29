@@ -31,18 +31,18 @@ const projects = `
 <h1>Projects</h1>
     <div class="cards">
         <div class="card">
+            <h2><a class="link" href="https://github.com/jeetme/java-brewed" target="_blank">Java brewed</a></h2>
+            <p>A fast-paced yet in-depth learning resource for Java.</p>
+        </div>
+        
+        <div class="card">
             <h2><a class="link" href="https://jeetme.github.io/wncc-task-1/" target="_blank">Weather app</a></h2>
             <p>A simple weather app that allows users to check real time weather infomation for different locations.</p>
         </div>
-
+        
         <div class="card">
             <h2><a class="link" href="https://jeetme.github.io/Calculator/" target="_blank">Simple calculator</a></h2>
             <p>Built a responsive web - based calculator using HTML, CSS and JavaScript and deployed the application using GitHub Pages</p>
-        </div>
-
-        <div class="card">
-            <h2><a class="link" href="https://github.com/jeetme/java-brewed" target="_blank">Java brewed</a></h2>
-            <p>A fast-paced yet in-depth learning resource for Java.</p>
         </div>
 
         <div class="card">
