@@ -52,7 +52,7 @@ const projects = `
     </div>
 `
 const socials = `
-<h3>Contact</h3>
+<h1>Contact</h1>
     <div class="cards">
         <div class="card">
             <h2>E-Mail</h2>
@@ -64,7 +64,7 @@ const socials = `
         </div>
     </div>
 <br>
-<h3>Coding Platforms</h3>
+<h1>Coding Platforms</h1>
     <div class = "cards">
         <div class="card">
             <h2>LeetCode</h2>
