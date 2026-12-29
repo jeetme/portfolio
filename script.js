@@ -5,13 +5,13 @@ const socialsBtn = document.querySelector("#socials-btn")
 const detailsSection = document.querySelector(".details")
 
 const about = `
-<h2>About</h2>
+<h1>About</h1>
 <p>I'm an aspiring Computer Science student with a strong foundation in Java, 
 hands-on experience building web applications, and a proactive approach to 
 learning. I'm interested in developing practical software projects and 
 strengthening my skills in software development.</p>
 
-<h3>Education</h3>
+<h2>Education</h2>
     <ul>
         <li><strong>B.Tech in Computer Science and Engineering</strong><br>National Institute of Technology, Patna (2026 - 30)</li>
         <li><strong>Class XII (ISC): 96.75%</strong><br>CISCE, Mount Assisi School, Bhagalpur (2025)</li>
@@ -19,7 +19,7 @@ strengthening my skills in software development.</p>
     </ul>
 `
 const skills = `
-<h2>Skills</h2>
+<h1>Skills</h1>
     <ul>
         <li><strong>Programming Languages: </strong> Java, JavaScript, Python</li>
         <li><strong>Tools and Platforms: </strong>Git, GitHub, Linux</li>
@@ -28,15 +28,25 @@ const skills = `
     </ul>
 `
 const projects = `
-<h2>Projects</h2>
+<h1>Projects</h1>
     <div class="cards">
         <div class="card">
-            <h3>Weather app</h3>
-            <p>Live weather using the OpenWeather API.</p>
+            <h2><a class="link" href="https://jeetme.github.io/wncc-task-1/" target="_blank">Weather app</a></h2>
+            <p>A simple weather app that allows users to check real time weather infomation for different locations.</p>
         </div>
 
         <div class="card">
-            <h3>This portfolio</h3>
+            <h2><a class="link" href="https://jeetme.github.io/Calculator/" target="_blank">Simple calculator</a></h2>
+            <p>Built a responsive web - based calculator using HTML, CSS and JavaScript and deployed the application using GitHub Pages</p>
+        </div>
+
+        <div class="card">
+            <h2><a class="link" href="https://github.com/jeetme/java-brewed" target="_blank">Java brewed</a></h2>
+            <p>A fast-paced yet in-depth learning resource for Java.</p>
+        </div>
+
+        <div class="card">
+            <h2><a class="link" href="https://github.com/jeetme/portfolio/" target="_blank">This portfolio</a></h2>
             <p>A tabbed single-page site.</p>
         </div>
     </div>
@@ -45,28 +55,28 @@ const socials = `
 <h2>Contact</h2>
     <div class="cards">
         <div class="card">
-            <h3>E-Mail</h3>
-            <p><a href="mailto:jeet.findme@gmail.com">jeet.findme@gmail.com</a></p>
+            <h2>E-Mail</h2>
+            <p class="social"><a class="link" href="mailto:jeet.findme@gmail.com">jeet.findme@gmail.com</a></p>
         </div>
         <div class="card">
-            <h3>GitHub</h3>
-            <p><a href="https://github.com/jeetme">jeetme</a></p>
+            <h2>GitHub</h2>
+            <p = class="social"><a class="link" href="https://github.com/jeetme" target="_blank">jeetme</a></p>
         </div>
     </div>
 <br>
 <h2>Coding Platforms</h2>
     <div class = "cards">
         <div class="card">
-            <h3>LeetCode</h3>
-            <p><a href="https://leetcode.com/u/jeetme">jeetme</a></p>
+            <h2>LeetCode</h2>
+            <p = class="social"><a class="link" href="https://leetcode.com/u/jeetme" target="_blank">jeetme</a></p>
         </div>
         <div class="card">
-            <h3>CodeWars</h3>
-            <p><a href="https://codewars.com/users/jeetme">jeetme</a></p>
+            <h2>CodeWars</h2>
+            <p = class="social"><a class="link" href="https://codewars.com/users/jeetme" target="_blank">jeetme</a></p>
         </div>
         <div class="card">
-            <h3>CodeForces</h3>
-            <p><a href="https://codeforces.com/profile/jeetme">jeetme</a></p>
+            <h2>CodeForces</h2>
+            <p = class="social"><a class="link" href="https://codeforces.com/profile/jeetme" target="_blank">jeetme</a></p>
         </div>
     </div>
 `
