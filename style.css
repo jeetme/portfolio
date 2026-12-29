@@ -1,7 +1,7 @@
 * {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
@@ -60,7 +60,8 @@ body {
     border-radius: 24px 24px 4px 4px;
 }
 
-#skills-btn, #projects-btn {
+#skills-btn,
+#projects-btn {
     border-radius: 4px 4px 4px 4px;
 }
 
@@ -84,4 +85,54 @@ body {
     padding: 12px;
     border-radius: 24px;
     background-color: rgb(237, 237, 237);
+    line-height: 1.6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 16px;
+    background: white;
+}
+
+.details h2 {
+    margin-bottom: 16px;
+}
+
+.details h3 {
+    margin: 24px 0 8px;
+}
+
+.details p {
+    margin-bottom: 12px;
+}
+
+.details ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.details li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .navigation-bar {
+        flex: none;
+        margin: 0 12px 12px;
+    }
+
+    .details {
+        margin: 0 12px 12px;
+        padding: 24px;
+    }
 }
